@@ -1,30 +1,15 @@
-Agency Jekyll theme
-====================
+# Welcome to My Portfolio!
 
-Agency theme based on [Agency bootstrap theme ](https://startbootstrap.com/template-overviews/agency/)
+Hi! I'm a **Junior Data Engineer**, with a background in Graphic Design and a strong interest in data and technology.
 
-# How to use
+I'm passionate about working with data, developing technical skills, and building solutions that turn raw information into meaningful insights. My journey combines analytical thinking, creativity, and continuous learning.
 
-###Portfolio 
+Here you'll find a collection of personal and practical projects where I explore data engineering, data analytics, data visualization, and different technologies.
 
-Portfolio projects are in '/_posts'
+## Explore My Work
 
-Images are in '/img/portfolio'
+Want to learn more about my projects and experience? Visit my personal portfolio:
 
-###About
+**[Visit My Portfolio](https://monicaea98.github.io/)**
 
-Images are in '/img/about/'
-
-###Team
-
-Team members and info are in '_config.yml'
-
-Images are in '/img/team/'
-
-
-# Demo
-
-View this jekyll theme in action [here](https://y7kim.github.io/agency-jekyll-theme)
-
-=========
-For more details, read [documentation](http://jekyllrb.com/)
+Thanks for stopping by!
