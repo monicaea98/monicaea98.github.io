@@ -1,6 +1,6 @@
 # Welcome to My Portfolio!
 
-Hi! I'm a **Junior Data Engineer**, with a background in Graphic Design and a strong interest in data and technology.
+Hi! I'm a **Junior Data Engineer at Capgemini**, with a background in Graphic Design and a strong interest in data and technology.
 
 I'm passionate about working with data, developing technical skills, and building solutions that turn raw information into meaningful insights. My journey combines analytical thinking, creativity, and continuous learning.
 
